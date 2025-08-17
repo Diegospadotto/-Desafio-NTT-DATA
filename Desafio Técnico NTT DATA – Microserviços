@@ -1,0 +1,99 @@
+Desafio Técnico NTT DATA – Microserviços
+Sistema distribuído com arquitetura baseada em microsserviços, que simula um catálogo de produtos e gerenciamento de pedidos. Desenvolvido com Spring Boot, Spring Cloud, Eureka Server, e API Gateway, este projeto demonstra na prática os fundamentos de arquitetura de microsserviços e comunicação entre serviços RESTful.
+
+🧩 Tecnologias Utilizadas
+✅ Java 17+
+
+✅ Spring Boot
+
+✅ Spring Cloud (Eureka, Gateway)
+
+✅ Maven
+
+✅ REST APIs
+
+✅ Postman (para testes)
+
+✅ Docker (opcional)
+
+🛠️ Estrutura do Projeto
+Código
+nttdata-microservices/
+├── catalog-service/         # Microsserviço de catálogo de produtos
+│   └── src/
+├── order-service/           # Microsserviço de pedidos
+│   └── src/
+├── api-gateway/             # Gateway para roteamento de requisições
+│   └── src/
+├── service-discovery/       # Eureka Server para registro de serviços
+│   └── src/
+├── README.md
+└── docker-compose.yml       # (opcional)
+📦 Funcionalidades
+🛍️ Catálogo de Produtos
+Listagem de produtos
+
+Consulta por ID
+
+Cadastro de novos produtos
+
+📦 Serviço de Pedidos
+Criação de pedidos com base em produtos
+
+Simulação de compra
+
+Histórico de pedidos
+
+🌐 API Gateway
+Roteamento inteligente entre serviços
+
+Centralização de endpoints
+
+🔍 Service Discovery
+Registro automático dos microsserviços
+
+Balanceamento de carga (simulado)
+
+⚙️ Como Executar
+Clone o repositório:
+
+bash
+git clone https://github.com/seu-usuario/nttdata-microservices.git
+cd nttdata-microservices
+Inicie o Eureka Server:
+
+bash
+cd service-discovery
+mvn spring-boot:run
+Inicie o API Gateway:
+
+bash
+cd api-gateway
+mvn spring-boot:run
+Inicie os microsserviços:
+
+bash
+cd catalog-service
+mvn spring-boot:run
+
+cd ../order-service
+mvn spring-boot:run
+Teste os endpoints via Postman ou navegador:
+
+http://localhost:8080/catalog/products
+
+http://localhost:8080/orders
+
+📚 Aprendizados
+Arquitetura de microsserviços
+
+Comunicação entre serviços via REST
+
+Registro e descoberta de serviços com Eureka
+
+Roteamento com Spring Cloud Gateway
+
+Boas práticas com Spring Boot
+
+👨‍💻 Autor
+Desenvolvido por Diego como parte do desafio técnico da NTT DATA via DIO.
